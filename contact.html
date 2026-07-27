@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Support | Ascender</title>
+  <meta name="description" content="Whether you are initiating a new enterprise project or require dedicated technical assistance, our operational hub in Abuja is structured to respond with agility and rigor." />
+  <meta property="og:title" content="Contact & Support | Ascender" />
+  <meta property="og:description" content="Precision support and partnership from our Abuja operations center." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">Ascender</a>
+      <div class="nav__links">
+        <a class="nav__link" href="index.html">Systems</a>
+        <a class="nav__link" href="services.html">Services</a>
+        <a class="nav__link" href="services.html#expertise">Expertise</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link nav__link--active" href="contact.html">Contact</a>
+      </div>
+      <div class="nav__cta-wrapper">
+        <a class="btn btn--primary btn--nav" href="contact.html">Get Started</a>
+      </div>
+      <button class="nav__mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="mobile-menu__link" href="index.html">Systems</a>
+    <a class="mobile-menu__link" href="services.html">Services</a>
+    <a class="mobile-menu__link" href="services.html#expertise">Expertise</a>
+    <a class="mobile-menu__link" href="about.html">About</a>
+    <a class="mobile-menu__link mobile-menu__link--active" href="contact.html">Contact</a>
+    <div class="mobile-menu__cta">
+      <a class="btn btn--primary w-full" href="contact.html">Get Started</a>
+    </div>
+  </div>
+
+  <main class="relative">
+    <!-- Background Grid Pattern -->
+    <div class="grid-pattern-overlay" style="height: 600px;"></div>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="relative z-10 container" style="padding-top: 96px; padding-bottom: 64px;">
+      <h1 class="display-title text-primary max-w-3xl fade-in">
+        Precision Support &amp; Partnership
+      </h1>
+      <p class="text-body-lg text-on-surface-variant max-w-2xl mt-6 fade-in">
+        Whether you are initiating a new enterprise project or require dedicated technical assistance, our operational hub in Abuja is structured to respond with agility and rigor.
+      </p>
+    </section>
+
+    <!-- ===== Content Grid ===== -->
+    <section class="relative z-10 container" style="padding-bottom: 96px;">
+      <div class="contact-grid">
+
+        <!-- Left Column: Inquiry Form -->
+        <div class="card fade-in" style="border-radius: var(--radius-xl); padding: var(--space-8); box-shadow: var(--shadow-sm);">
+          <div class="flex items-center gap-3 mb-8 border-b" style="padding-bottom: var(--space-4); border-color: var(--color-surface-variant);">
+            <span class="material-symbols-outlined text-secondary">forum</span>
+            <h2 class="text-headline-lg text-primary">Project Inquiry</h2>
+          </div>
+
+          <form class="space-y-6" id="contact-form">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="name">Full Name</label>
+                <input class="form-input" id="name" type="text" placeholder="Jane Doe" />
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Corporate Email</label>
+                <input class="form-input" id="email" type="email" placeholder="jane@organization.gov" />
+                <span class="form-error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="organization">Organization / Agency</label>
+              <input class="form-input" id="organization" type="text" placeholder="Ministry of Technology" />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="details">Project Specifications</label>
+              <textarea class="form-input form-input--textarea" id="details" rows="5" placeholder="Briefly describe your systems requirement or support needs..."></textarea>
+              <span class="form-error"></span>
+            </div>
+
+            <div class="flex items-center justify-between" style="padding-top: var(--space-4);">
+              <span class="secure-label">
+                <span class="material-symbols-outlined">lock</span> Data transmitted securely.
+              </span>
+              <button class="btn btn--primary" type="submit">
+                Submit Inquiry <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Column: Support & Location -->
+        <div class="flex flex-col gap-6">
+
+          <!-- Abuja Operations Card -->
+          <div class="card contact-ops-card fade-in" style="border-radius: var(--radius-xl); padding: var(--space-8);">
+            <div class="card__icon-bg">
+              <span class="material-symbols-outlined text-secondary">architecture</span>
+            </div>
+            <div style="position: relative; z-index: 1;">
+              <div class="chip chip--status mb-4">
+                <span class="chip__dot" style="background-color: var(--color-tertiary-container);"></span>
+                <span class="text-label-mono text-primary">[ACTIVE HQ]</span>
+              </div>
+              <h3 class="text-headline-md text-primary mb-3">Abuja Operations Center</h3>
+              <p class="text-body-md text-on-surface-variant mb-6">
+                We pride ourselves on local resilience. Our Abuja headquarters provides comprehensive on-site support and dedicated in-person training for enterprise and government partners across the region.
+              </p>
+              <ul class="space-y-3">
+                <li class="check-item">
+                  <span class="material-symbols-outlined" style="font-size: 20px;">check_circle</span>
+                  <span class="text-body-md">On-premise system deployment assistance.</span>
+                </li>
+                <li class="check-item">
+                  <span class="material-symbols-outlined" style="font-size: 20px;">check_circle</span>
+                  <span class="text-body-md">Custom administrative training sessions.</span>
+                </li>
+                <li class="check-item">
+                  <span class="material-symbols-outlined" style="font-size: 20px;">check_circle</span>
+                  <span class="text-body-md">Direct SLA-backed hardware interventions.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Details -->
+          <div class="card fade-in" style="border-radius: var(--radius-xl); padding: var(--space-8);">
+            <h3 class="text-label-mono text-on-surface-variant mb-4 uppercase tracking-wider">Direct Channels</h3>
+            <div class="flex flex-col gap-6">
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <span class="material-symbols-outlined">mail</span>
+                </div>
+                <div>
+                  <p class="text-body-md font-medium text-primary">Support Desk</p>
+                  <a class="text-body-md text-on-surface-variant" href="mailto:support@ascender.software" style="transition: color var(--transition-fast);">support@ascender.software</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon">
+                  <span class="material-symbols-outlined">call</span>
+                </div>
+                <div>
+                  <p class="text-body-md font-medium text-primary">Emergency Line</p>
+                  <p class="text-body-md text-on-surface-variant">+234 (0) 800 ASCENDER</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Map Section ===== -->
+    <section class="w-full border-t bg-surface-low py-12">
+      <div class="container">
+        <div class="flex items-center gap-2 mb-6 fade-in">
+          <span class="material-symbols-outlined text-on-surface-variant">map</span>
+          <h3 class="text-label-mono text-on-surface-variant uppercase tracking-wider">Location Data</h3>
+        </div>
+        <div
+          class="map-container fade-in"
+          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCI0him3Nlgi8bULc0z0HLvAmP0Tv_CHPiaz4sBcnAsWp1snMjHmF0ddGfN5T7mKfeLfc60ipwZ71xyM_hz4Wn3qol6VxJiDaR6il9UfZQIkSWTZ-2nw029Q6wHqZxnfkro7C_5SzE-T002VD2rWMEOitQVrxYtw-_RdmQeUS7UxYBo_kRWWoKb4bzryq641IKmz8aZ7Bl5PyFIuEymKMGVwPJ2OhCI_dEeKG4LP4AlwBbWI8jeLn-rBpt6v8KsevHutImqBvEw-Cc');"
+        >
+          <div class="map-overlay">
+            <span class="material-symbols-outlined text-primary" style="margin-top: 2px;">location_on</span>
+            <div>
+              <p class="text-body-md font-medium text-primary">Ascender Software Ltd.</p>
+              <p class="text-body-md text-on-surface-variant">Central Business District,<br />Abuja, Federal Capital Territory,<br />Nigeria</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <a class="footer__brand" href="index.html">Ascender</a>
+        <p class="footer__copy">© 2024 Ascender Software Ltd. Abuja, Nigeria. Built to international standards.</p>
+      </div>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Privacy Policy</a>
+        <a class="footer__link" href="#">Terms of Service</a>
+        <a class="footer__link" href="#">Security Architecture</a>
+        <a class="footer__link" href="#">SLA</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

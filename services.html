@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ascender | Services & Expertise</title>
+  <meta name="description" content="We architect web and mobile platforms built for demanding operational environments. Offline-first capabilities, uncompromising security, and robust scalability." />
+  <meta property="og:title" content="Ascender | Services & Expertise" />
+  <meta property="og:description" content="End-to-end development of mission-critical systems designed to operate flawlessly under varying network conditions." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">Ascender</a>
+      <div class="nav__links">
+        <a class="nav__link" href="index.html">Systems</a>
+        <a class="nav__link nav__link--active" href="services.html">Services</a>
+        <a class="nav__link nav__link--active" href="#expertise">Expertise</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </div>
+      <div class="nav__cta-wrapper">
+        <a class="btn btn--primary btn--nav" href="contact.html">Get Started</a>
+      </div>
+      <button class="nav__mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="mobile-menu__link" href="index.html">Systems</a>
+    <a class="mobile-menu__link mobile-menu__link--active" href="services.html">Services</a>
+    <a class="mobile-menu__link" href="#expertise">Expertise</a>
+    <a class="mobile-menu__link" href="about.html">About</a>
+    <a class="mobile-menu__link" href="contact.html">Contact</a>
+    <div class="mobile-menu__cta">
+      <a class="btn btn--primary w-full" href="contact.html">Get Started</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== Hero Section ===== -->
+    <section class="hero section relative" style="padding-top: 96px; padding-bottom: 128px; background-color: var(--color-surface);">
+      <div class="blueprint-bg--overlay"></div>
+      <div class="container relative z-10">
+        <div class="hero__content">
+          <div class="chip chip--status mb-6 fade-in">
+            <span class="chip__dot"></span>
+            <span class="text-label-mono text-primary">CORE COMPETENCIES</span>
+          </div>
+          <h1 class="display-title text-primary mb-6 fade-in">
+            Engineering Reliability. <br />
+            Delivering Precision.
+          </h1>
+          <p class="text-body-lg text-on-surface-variant mb-10 max-w-2xl fade-in">
+            We architect web and mobile platforms built for demanding operational environments. Our technical foundation prioritizes offline-first capabilities, uncompromising security, and robust scalability.
+          </p>
+          <div class="hero__actions fade-in">
+            <a class="btn btn--primary" href="#platforms">
+              View Methodology <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Technical Services Bento Grid ===== -->
+    <section class="section bg-surface-lowest" id="platforms">
+      <div class="container">
+        <div class="mb-16 fade-in">
+          <h2 class="text-headline-lg text-primary mb-4">Core Platforms</h2>
+          <p class="text-body-md text-on-surface-variant max-w-2xl">End-to-end development of mission-critical systems designed to operate flawlessly under varying network conditions.</p>
+        </div>
+
+        <div class="bento-grid bento-grid--12 stagger-children">
+          <!-- Mobile Development — Spans 8 columns -->
+          <div class="card bento-span-8 fade-in" style="padding: var(--space-8);">
+            <div class="card__icon-bg">
+              <span class="material-symbols-outlined">smartphone</span>
+            </div>
+            <div class="tech-label">[ MOBILE PLATFORMS ]</div>
+            <h3 class="text-headline-md text-primary mb-4">Offline-First Mobile Architecture</h3>
+            <p class="text-body-md text-on-surface-variant mb-8 max-w-md">
+              Native and cross-platform applications engineered to maintain data integrity and user flow even when connectivity drops. We utilize advanced local databases and sync resolution strategies.
+            </p>
+            <div class="spec-grid">
+              <div class="spec-item">
+                <div class="spec-item__label">LOCAL DB</div>
+                <div class="spec-item__value">SQLite &amp; WatermelonDB</div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-item__label">SYNC STRATEGY</div>
+                <div class="spec-item__value">Conflict-Free (CRDTs)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Applications — Spans 4 columns -->
+          <div class="card bento-span-4 flex flex-col fade-in" style="padding: var(--space-8);">
+            <div class="tech-label">[ WEB SYSTEMS ]</div>
+            <h3 class="text-headline-md text-primary mb-4">Scalable Portals</h3>
+            <p class="text-body-md text-on-surface-variant mb-8">
+              High-performance progressive web apps (PWAs) and enterprise portals tailored for complex data visualization and administrative control.
+            </p>
+            <ul class="space-y-3" style="margin-top: auto;" id="expertise">
+              <li class="check-item">
+                <span class="material-symbols-outlined">check_circle</span>
+                <span>React / Next.js Ecosystem</span>
+              </li>
+              <li class="check-item">
+                <span class="material-symbols-outlined">check_circle</span>
+                <span>WebSockets for Real-time</span>
+              </li>
+              <li class="check-item">
+                <span class="material-symbols-outlined">check_circle</span>
+                <span>Service Worker Caching</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <a class="footer__brand" href="index.html">Ascender</a>
+        <p class="footer__copy">© 2024 Ascender Software Ltd. Abuja, Nigeria. Built to international standards.</p>
+      </div>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Privacy Policy</a>
+        <a class="footer__link" href="#">Terms of Service</a>
+        <a class="footer__link" href="#">Security Architecture</a>
+        <a class="footer__link" href="#">SLA</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

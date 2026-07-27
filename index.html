@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ascender | Systems That Simply Work</title>
+  <meta name="description" content="International engineering standards meets Abuja-local reliability. Ascender builds stable, structured interfaces and resilient backend systems designed for operational reality." />
+  <meta property="og:title" content="Ascender | Systems That Simply Work" />
+  <meta property="og:description" content="International engineering standards meets Abuja-local reliability. We build resilient backend systems designed for operational reality." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">Ascender</a>
+
+      <div class="nav__links">
+        <a class="nav__link nav__link--active" href="index.html">Systems</a>
+        <a class="nav__link" href="services.html">Services</a>
+        <a class="nav__link" href="services.html#expertise">Expertise</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav__cta-wrapper">
+        <a class="btn btn--primary btn--nav" href="contact.html">Get Started</a>
+      </div>
+
+      <button class="nav__mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="mobile-menu__link mobile-menu__link--active" href="index.html">Systems</a>
+    <a class="mobile-menu__link" href="services.html">Services</a>
+    <a class="mobile-menu__link" href="services.html#expertise">Expertise</a>
+    <a class="mobile-menu__link" href="about.html">About</a>
+    <a class="mobile-menu__link" href="contact.html">Contact</a>
+    <div class="mobile-menu__cta">
+      <a class="btn btn--primary w-full" href="contact.html">Get Started</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== Hero Section ===== -->
+    <section class="hero blueprint-bg section" style="padding-top: 96px; padding-bottom: 160px;">
+      <div class="container relative z-10">
+        <div class="hero__content">
+          <div class="chip chip--status mb-6 fade-in">
+            <span class="chip__dot chip__dot--pulse"></span>
+            <span class="text-label-mono uppercase tracking-wider" style="font-size: 12px; color: var(--color-on-surface-variant);">V2.4 Deployed Locally</span>
+          </div>
+          <h1 class="display-title hero__title fade-in">
+            Systems that simply work.
+          </h1>
+          <p class="text-body-lg hero__subtitle fade-in">
+            International engineering standards meets Abuja-local reliability. We build stable, structured interfaces and resilient backend systems designed for operational reality.
+          </p>
+          <div class="hero__actions fade-in">
+            <a class="btn btn--primary" href="contact.html">
+              Deploy Now <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+            <a class="btn btn--secondary" href="services.html">
+              View Documentation
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Core Industries Bento Grid ===== -->
+    <section class="section bg-surface" id="industries">
+      <div class="container">
+        <div class="mb-16 fade-in">
+          <h2 class="text-headline-lg text-primary-container mb-4">Engineered for Operations</h2>
+          <p class="text-body-md text-on-surface-variant max-w-xl">
+            Precision-built modules tailored for high-transaction environments. No flighty trends, just built-to-last software.
+          </p>
+        </div>
+
+        <div class="bento-grid stagger-children">
+          <!-- Hospitality — Spans 2 columns -->
+          <div class="card bento-span-2 fade-in">
+            <div class="card__number">01</div>
+            <div class="flex items-center gap-3 mb-6">
+              <span class="material-symbols-outlined text-secondary">hotel</span>
+              <h3 class="text-headline-md text-primary-container">Hospitality</h3>
+            </div>
+            <p class="text-body-md text-on-surface-variant mb-8 max-w-md">
+              Seamless booking engines, integrated property management, and localized payment gateways designed to keep your rooms occupied and operations smooth.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="chip">PMS Integration</span>
+              <span class="chip">Local Payment API</span>
+            </div>
+          </div>
+
+          <!-- Retail -->
+          <div class="card fade-in">
+            <div class="flex items-center gap-3 mb-6">
+              <span class="material-symbols-outlined text-secondary">storefront</span>
+              <h3 class="text-headline-md text-primary-container">Retail</h3>
+            </div>
+            <p class="text-body-md text-on-surface-variant mb-8">
+              High-availability POS systems and inventory sync built to withstand intermittent connectivity without data loss.
+            </p>
+            <div class="flex flex-wrap gap-2" style="margin-top: auto;">
+              <span class="chip">Offline Mode</span>
+            </div>
+          </div>
+
+          <!-- Service Infrastructure — Full width -->
+          <div class="card service-infra-card fade-in" style="grid-column: 1 / -1;">
+            <div class="max-w-xl">
+              <div class="flex items-center gap-3 mb-6">
+                <span class="material-symbols-outlined text-secondary">engineering</span>
+                <h3 class="text-headline-md text-primary-container">Service Infrastructure</h3>
+              </div>
+              <p class="text-body-md text-on-surface-variant">
+                Dispatch, scheduling, and client management portals for service-oriented businesses. Automated invoicing and real-time technician tracking built on a rigid, secure framework.
+              </p>
+            </div>
+            <div class="status-widget">
+              <div class="status-widget__header">
+                <span class="status-widget__label">System Status</span>
+                <span class="status-widget__value">
+                  <span class="status-widget__dot"></span> Optimal
+                </span>
+              </div>
+              <div class="status-widget__bars">
+                <div class="progress-bar"><div class="progress-bar__fill" style="width: 80%;"></div></div>
+                <div class="progress-bar"><div class="progress-bar__fill" style="width: 60%;"></div></div>
+                <div class="progress-bar"><div class="progress-bar__fill" style="width: 92%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why Abuja Matters ===== -->
+    <section class="section bg-dark" id="abuja">
+      <div class="container two-col">
+        <div class="fade-in-left">
+          <h2 class="text-headline-lg mb-6">Why Abuja Matters</h2>
+          <p class="text-body-lg mb-8" style="color: var(--color-primary-fixed-dim);">
+            We aren't just selling software from afar. We are grounded in the realities of operating in Nigeria's capital. Our systems are resilient by design, backed by boots on the ground.
+          </p>
+          <ul class="space-y-6">
+            <li class="feature-item border-b" style="padding-bottom: var(--space-6); border-color: var(--color-on-primary-fixed-variant);">
+              <div class="feature-item__icon">
+                <span class="material-symbols-outlined">support_agent</span>
+              </div>
+              <div>
+                <h4 class="feature-item__title">Direct Local Support</h4>
+                <p class="feature-item__desc">When critical infrastructure fails, you don't need a ticketing queue. You need direct intervention from engineers in your timezone, in your city.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-item__icon">
+                <span class="material-symbols-outlined">school</span>
+              </div>
+              <div>
+                <h4 class="feature-item__title">On-the-Ground Training</h4>
+                <p class="feature-item__desc">Deployment is only half the battle. We conduct rigorous, in-person training sessions for your staff to ensure full adoption of the technology stack.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="image-hero fade-in-right">
+          <img
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEIXvrQIxu1pvyJMd0_2CFu2fU12hn3RWzuA_FbHS-W-q1djkmH1yfyJ7AogK3DIeVgp05OJrIXYG69s8S5s7nq4I3eE4SD9_uzSK25vhLknMQ2CGKx1sBa2hynUw5Z7gX0x4j7utM582J8jo8bCrmjaEsEgSIwV2EKSBWGD42h95LPdxfo3j-U5JgS0ccXj2BNFp1NsQFmiDe97qM6xP8z9I8vy1WeLlfr1EOfqBJnsrlcrGCICXvWT5nvBhUe6KTPLut2bvCLew"
+            alt="A detailed map of Abuja, Nigeria styled in a dark, high-contrast engineering aesthetic"
+            loading="lazy"
+          />
+          <div class="image-hero__gradient"></div>
+          <div class="image-hero__overlay">
+            <div class="image-hero__card">
+              <span>ASC_HQ_ABJ</span>
+              <span>LAT: 9.0765, LNG: 7.3986</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <a class="footer__brand" href="index.html">Ascender</a>
+        <p class="footer__copy">© 2024 Ascender Software Ltd. Abuja, Nigeria. Built to international standards.</p>
+      </div>
+      <div class="footer__links">
+        <a class="footer__link" href="#">Privacy Policy</a>
+        <a class="footer__link" href="#">Terms of Service</a>
+        <a class="footer__link" href="#">Security Architecture</a>
+        <a class="footer__link" href="#">SLA</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
